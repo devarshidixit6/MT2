@@ -1,0 +1,134 @@
+
+body {
+    background-color: #4e7fc0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 800px;
+    margin: 20px auto;
+    background-color: white;
+    border: 4px solid #124878;
+    border-radius: 18px;
+    padding: 3px;
+}
+
+.header {
+    background-color: #041932;
+    color: white;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+.subtitle {
+    color: #a01515;
+    margin: 10px 22px 0px;
+    font-size: 14px;
+}
+
+.navbar {
+    background-color: #0a3563;
+    padding: 18px 25px;
+    text-align: right;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0px 15px;
+}
+
+.about {
+    border: 2px solid #b6d4ea;
+    border-radius: 12px;
+    margin: 25px 22px 50px;
+    padding: 25px;
+    height: 270px;
+}
+
+.profile {
+    display: inline-block;
+    vertical-align: middle;
+    width: 170px;
+    height: 210px;
+    background-color: #ac2222;
+    border: 4px solid #1571bc;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 20px 35px 0px 12px;
+}
+
+.head {
+    width: 68px;
+    height: 83px;
+    background-color: #cf8b5a;
+    border-radius: 50%;
+    margin: 24px auto 0px;
+}
+
+.body {
+    width: 110px;
+    height: 110px;
+    background-color: #1b4f83;
+    border-radius: 45% 45% 35% 35%;
+    margin: auto;
+}
+
+.details {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.details h2 {
+    color: #083e6e;
+    font-size: 28px;
+    margin-top: 0px;
+}
+
+.details p {
+    color: #9c0909;
+    font-size: 16px;
+    line-height: 28px;
+}
+
+.details h3 {
+    color: #095291;
+    font-size: 21px;
+    margin-top: 30px;
+}
+
+.skill {
+    display: inline-block;
+    width: 72px;
+    padding: 14px 10px;
+    margin-right: 8px;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+.html {
+    background-color: #ed6e13;
+}
+
+.css {
+    background-color: #157fea;
+}
+
+.js {
+    background-color: #786403;
+}
+
+.react {
+    background-color: #08b7cb;
+}
+
